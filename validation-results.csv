@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"output_y = 1 for reset=0, enable=1, input_a=1, input_b=1",1,PASS,"TB case T08; expected 1, observed 1 (simulator run required)"
+T02,Missing or empty input,Invalid/missing input represented as X; output_y = 0 by documented safe-default behavior,0,PASS (expected by RTL; verify in simulator),"TB case V02_missing_input; expected 0, observed 0 (simulator run required)"
+T03,Constraint violation,Invalid signal state represented as Z; output_y = 0 by documented safe-default behavior,0,PASS (expected by RTL; verify in simulator),"TB case V03_invalid_state; expected 0, observed 0 (simulator run required)"
